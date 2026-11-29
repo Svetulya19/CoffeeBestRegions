@@ -10,7 +10,7 @@ body {
     background-color: rgb(255, 255, 255);
 }
 
-header {
+.header {
     background-image: url(../img/coffee-bgnd.jpeg);
     background-size: cover;
     background-position: center;
@@ -18,15 +18,15 @@ header {
     height: 388px;
 }
 
-header > h1 {
-    font-size: 78px;
+.header > h1 {
+    font-size: 100px;
     font-family: 'Covered By Your Grace', cursive;
-    text-align: center;
     color: #2b1810bf;
-    padding-top: 100px;
+    /*text-align: center;*/
+    /*padding-top: 100px;*/
 }
 
-main {
+.main {
     position: relative;
 }
 
@@ -38,48 +38,50 @@ main {
     overflow-y: auto;
 }
 
-main div > h2 {
+.main div > h2 {
+    font-family: "Nunito Sans", sans-serif;
     font-size: 28px;
     font-weight: 700;
     background-color: #aa8eb8;
-    text-align: center;
     color: #2b1810bf;
-    text-transform: uppercase;
+    /*text-align: center;*/
+    /*text-transform: uppercase;*/
 }
 
-main div > p {
-    font-size: 18px;
+.main div > p {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1.25em;
     font-weight: 500;
     color: #454;
-    padding: 0 5px;
+    /*padding: 0 5px;*/
     text-align: justify;
     text-indent: 32px;
     line-height: 1.5;
-    margin-bottom: 30px;
+    /*margin-bottom: 30px;*/
 }
 
-main div > a {
+/*.main div > a {*/
 
-    color: #214e34;
-    font-weight: 600;
-    text-transform: uppercase;
-    text-decoration: none;
-    letter-spacing: 2px;
-}
+/*    color: #214e34;*/
+/*    font-weight: 600;*/
+/*    text-transform: uppercase;*/
+/*    text-decoration: none;*/
+/*    letter-spacing: 2px;*/
+/*}*/
 
-.left, .right {
-    width: 49%;
-    position: absolute;
-    top: 0;
-}
+/*.left, .right {*/
+/*    width: 49%;*/
+/*    position: absolute;*/
+/*    top: 0;*/
+/*}*/
 
-.left {
-    left: 0;
-}
+/*.left {*/
+/*    left: 0;*/
+/*}*/
 
-.right {
-    right: 0;
-}
+/*.right {*/
+/*    right: 0;*/
+/*}*/
 /*.main > table {*/
 /*    padding: 0;*/
 /*    font-family: 'Nunito Sans', sans-serif;*/
